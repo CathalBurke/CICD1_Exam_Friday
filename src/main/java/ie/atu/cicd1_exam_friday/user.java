@@ -1,5 +1,4 @@
 package ie.atu.cicd1_exam_friday;
-
 @ALLARGSCONSTRUCTOR
 @NOARGSCONSTRUCTOR
 @Entity
